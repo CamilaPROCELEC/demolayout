@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="UniClubTitle">
+        <item name="android:textSize">@dimen/title_size</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="UniClubSubtitle">
+        <item name="android:textSize">@dimen/subtitle_size</item>
+        <item name="android:textColor">@color/purple_light</item>
+    </style>
+
+    <style name="UniClubSectionTitle">
+        <item name="android:textSize">@dimen/section_title_size</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="UniClubItemTitle">
+        <item name="android:textSize">@dimen/item_title_size</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="UniClubItemCategory">
+        <item name="android:textSize">@dimen/item_category_size</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+</resources>

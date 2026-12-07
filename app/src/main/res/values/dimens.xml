@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="item_spacing">8dp</dimen>
+    <dimen name="section_spacing">12dp</dimen>
+    <dimen name="title_size">28sp</dimen>
+    <dimen name="subtitle_size">14sp</dimen>
+    <dimen name="section_title_size">18sp</dimen>
+    <dimen name="item_title_size">16sp</dimen>
+    <dimen name="item_category_size">13sp</dimen>
+    <dimen name="emoji_size">24sp</dimen>
+    <dimen name="icon_container_size">48dp</dimen>
+    <dimen name="button_height">48dp</dimen>
+</resources>

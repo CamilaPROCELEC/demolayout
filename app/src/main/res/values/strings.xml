@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">UniClub</string>
+    <string name="app_subtitle">Explora, aprende y participa</string>
+    <string name="new_activity">Nueva actividad</string>
+    <string name="activity_name">Nombre de la actividad</string>
+    <string name="add_activity">+ Agregar actividad</string>
+    <string name="activities">Actividades extracurriculares</string>
+    <string name="activity_count">%1$d actividades disponibles</string>
+    <string name="delete_activity">Eliminar actividad</string>
+    <string name="empty_name">Ingresa el nombre de la actividad</string>
+    <string name="activity_added">Actividad agregada correctamente</string>
+    <string name="activity_deleted">Actividad eliminada</string>
+
+    <string-array name="categories">
+        <item>Deportes</item>
+        <item>Bienestar</item>
+        <item>Arte y cultura</item>
+        <item>Recreación</item>
+        <item>Tecnología</item>
+        <item>Responsabilidad social</item>
+    </string-array>
+</resources>
